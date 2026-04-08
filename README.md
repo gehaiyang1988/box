@@ -1,0 +1,2 @@
+# box
+full_life
